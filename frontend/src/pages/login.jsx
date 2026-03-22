@@ -1,3 +1,4 @@
+import BASE_URL from "../api/config";
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { HelpCircle } from "lucide-react";
@@ -17,11 +18,16 @@ const Login = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
+      const BASE_URL = "https://musify-1-wy1l.onrender.com";
 
-    const endpoint =
-      activeTab === "login"
-        ? "http://127.0.0.1:8000/api/login"
-        : "http://127.0.0.1:8000/api/signup";
+const endpoint =
+  activeTab === "login"
+    ? `${BASE_URL}/api/login`
+    : `${BASE_URL}/api/signup`;
+    // const endpoint =
+    //   activeTab === "login"
+    //     ? "http://127.0.0.1:8000/api/login"
+    //     : "http://127.0.0.1:8000/api/signup";
 
     const payload =
       activeTab === "login"

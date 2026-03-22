@@ -9,19 +9,25 @@ app = FastAPI(title="Music Recommendation API")
 
 # ✅ CORS CONFIG
 # ✅ CORS CONFIG (allow both localhost & 127.0.0.1)
+# app.add_middleware(
+#     CORSMiddleware,
+#     allow_origins=[
+#         "http://localhost:5173",
+#         "http://127.0.0.1:5173",
+#         "http://localhost:5174",
+#         "http://127.0.0.1:5174",
+#     ],
+#     allow_credentials=True,
+#     allow_methods=["*"],
+#     allow_headers=["*"],
+# )
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "http://localhost:5174",
-        "http://127.0.0.1:5174",
-    ],
+    allow_origins=["https://musify-1-wy1l.onrender.com"],  # ✅ allow all (easy fix for now)
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PKL_PATH = os.path.join(BASE_DIR, "model", "music_ai_data.pkl")
 
