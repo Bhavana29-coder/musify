@@ -18,7 +18,7 @@ const Login = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
-      const BASE_URL = "https://musify-1-wy1l.onrender.com";
+      // const BASE_URL = "https://musify-1-wy1l.onrender.com";
 
 const endpoint =
   activeTab === "login"
