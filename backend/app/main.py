@@ -23,7 +23,9 @@ app = FastAPI(title="Music Recommendation API")
 # )
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://musify-2v59.onrender.com"],  # ✅ allow all (easy fix for now)
+    allow_origins=["http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "https://musify-2v59.onrender.com"],  # ✅ allow all (easy fix for now)
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
