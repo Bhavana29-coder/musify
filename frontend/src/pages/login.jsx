@@ -28,7 +28,7 @@ const endpoint =
     //   activeTab === "login"
     //     ? "http://127.0.0.1:8000/api/login"
     //     : "http://127.0.0.1:8000/api/signup";
-
+console.log("Calling API:", endpoint);
     const payload =
       activeTab === "login"
         ? { email, password }
