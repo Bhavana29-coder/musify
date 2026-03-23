@@ -8,14 +8,14 @@ from app.auth import router as auth_router   # ✅ Import auth routes
 app = FastAPI(title="Music Recommendation API")
 
 # ✅ CORS CONFIG
-# ✅ CORS CONFIG (allow both localhost & 127.0.0.1)
+# ✅ CORS CONFIG (allow both localhost & https://musify-1-wy1l.onrender.com)
 # app.add_middleware(
 #     CORSMiddleware,
 #     allow_origins=[
 #         "http://localhost:5173",
-#         "http://127.0.0.1:5173",
+#         "http://https://musify-1-wy1l.onrender.com:5173",
 #         "http://localhost:5174",
-#         "http://127.0.0.1:5174",
+#         "http://https://musify-1-wy1l.onrender.com:5174",
 #     ],
 #     allow_credentials=True,
 #     allow_methods=["*"],
@@ -25,7 +25,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
             "http://localhost:5173",
-    "http://127.0.0.1:5173",
+    "http://https://musify-1-wy1l.onrender.com:5173",
         "https://musify-2v59.onrender.com"],  # ✅ allow all (easy fix for now)
     allow_credentials=True,
     allow_methods=["*"],
